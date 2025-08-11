@@ -54,7 +54,7 @@ Les-4-toques/
 
 ## ✨ Equipe
 
-👩‍💻 **Anaïs.**  
+👩‍💻 **Anaïs**  
 👨‍💻 **Gary**  
 👨‍💻 **Nicolas**  
 👨‍💻 **Nabil**  
@@ -62,4 +62,3 @@ Les-4-toques/
 
 ---
 
-Tu veux que je t’aide à ajouter une section “API routes”, une démo en ligne, ou une version anglaise ?
